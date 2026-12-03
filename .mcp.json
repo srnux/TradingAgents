@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tradingagents": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["dist/mcp/server.js"]
+    }
+  }
+}

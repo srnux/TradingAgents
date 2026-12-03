@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": ["tradingagents"],
+  "permissions": {
+    "allow": ["mcp__tradingagents__*"]
+  }
+}
